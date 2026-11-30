@@ -1,1 +1,3 @@
 1.1
+dependabot_npm_and_yarn_site_brace-expansion-1.1.21
+dependabot_npm_and_yarn_site_postcss-selector-parser-6.1.6
